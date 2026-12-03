@@ -1,7 +1,9 @@
 {
     "name": "Omnilatent.Utils.EditorNS",
     "rootNamespace": "",
-    "references": [],
+    "references": [
+        "GUID:ef17b7f36a2a0a740aa0829b139d42ba"
+    ],
     "includePlatforms": [
         "Editor"
     ],
